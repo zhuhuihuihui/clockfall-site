@@ -1,0 +1,180 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pendule d&#x27;échecs en ligne : gratuite dans le navigateur</title>
+<meta name="description" content="Pendule d&#x27;échecs en ligne gratuite pour téléphone ou ordinateur : deux grandes moitiés, cadences 1+0 à 15+10, incrément Fischer, pause et drapeau.">
+<meta name="apple-itunes-app" content="app-id=6848892904">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Pendule d&#x27;échecs en ligne : gratuite dans le navigateur"><meta property="og:description" content="Pendule d&#x27;échecs en ligne gratuite pour téléphone ou ordinateur : deux grandes moitiés, cadences 1+0 à 15+10, incrément Fischer, pause et drapeau.">
+<meta property="og:url" content="https://scottzhu.com/clockfall-site/fr/online-chess-clock.html"><meta property="og:image" content="https://scottzhu.com/clockfall-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Pendule d&#x27;échecs en ligne : gratuite dans le navigateur">
+<meta name="twitter:description" content="Pendule d&#x27;échecs en ligne gratuite pour téléphone ou ordinateur : deux grandes moitiés, cadences 1+0 à 15+10, incrément Fischer, pause et drapeau."><meta name="twitter:image" content="https://scottzhu.com/clockfall-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/clockfall-site/fr/online-chess-clock.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/clockfall-site/online-chess-clock.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/clockfall-site/de/online-chess-clock.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/clockfall-site/es/online-chess-clock.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/clockfall-site/fr/online-chess-clock.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/clockfall-site/ja/online-chess-clock.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/clockfall-site/ko/online-chess-clock.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/clockfall-site/zh-hans/online-chess-clock.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/clockfall-site/zh-hant/online-chess-clock.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/clockfall-site/online-chess-clock.html"><meta property="og:locale" content="fr_FR"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Pendule d'échecs en ligne", "url": "https://scottzhu.com/clockfall-site/fr/online-chess-clock.html", "description": "Pendule d'échecs en ligne gratuite pour téléphone ou ordinateur : deux grandes moitiés à toucher, cadences 1+0 à 15+10 ou temps libre, incrément Fischer, pause et drapeau à zéro.", "applicationCategory": "GameApplication", "operatingSystem": "Any", "browserRequirements": "Nécessite JavaScript.", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}, "inLanguage": "fr"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "mainEntity": [{"@type": "Question", "name": "Que signifie 3+2 sur une pendule d'échecs ?", "acceptedAnswer": {"@type": "Answer", "text": "3+2 sur une pendule d'échecs signifie 3 minutes par joueur au départ, plus un incrément Fischer de 2 secondes ajouté à votre pendule chaque fois que vous terminez un coup."}}, {"@type": "Question", "name": "Qui appuie en premier sur la pendule ?", "acceptedAnswer": {"@type": "Answer", "text": "C'est le joueur qui a les Noirs qui appuie en premier sur la pendule, pour lancer celle des Blancs. Sur cette page, toucher une moitié avant la partie lance la pendule de votre adversaire."}}, {"@type": "Question", "name": "L'écran de mon téléphone va-t-il s'éteindre pendant la partie ?", "acceptedAnswer": {"@type": "Answer", "text": "L'écran reste allumé tant qu'une pendule tourne dans les navigateurs compatibles avec l'API Screen Wake Lock, dont Safari récent sur iPhone et Chrome. La note sous la pendule indique si cela a fonctionné."}}, {"@type": "Question", "name": "Que se passe-t-il si je touche deux fois par erreur ?", "acceptedAnswer": {"@type": "Answer", "text": "Un second toucher moins de 0,15 seconde après un appui accepté est ignoré, donc un rebond ne peut pas relancer votre propre pendule. Les touchers sur le côté qui ne tourne pas sont aussi ignorés."}}, {"@type": "Question", "name": "La pendule continue-t-elle si je change d'onglet ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, la pendule continue si vous changez d'onglet. Le temps est mesuré sur l'horloge du système, pas compté en ticks, donc l'affichage est juste à votre retour. Gardez la page ouverte pendant la partie."}}]}</script>
+</head><body><main>
+<nav><a href="./">Clockfall</a><a href="online-chess-clock.html">Pendule en ligne</a><a href="chess-time-controls.html">Cadences</a><a href="../how-to-use-a-chess-clock.html">Règles de la pendule</a><a href="../support">Assistance</a></nav>
+<p class="k">Outil gratuit · fonctionne dans le navigateur</p>
+<h1>Pendule d'échecs en ligne</h1>
+<p>Choisissez une cadence, posez votre téléphone ou ordinateur à côté de l'échiquier et touchez votre moitié après chaque coup.</p>
+
+<div class="presets" role="group" aria-label="Cadence" id="presets">
+<button type="button" data-b="1" data-i="0">1+0</button><button type="button" data-b="3" data-i="2">3+2</button><button type="button" data-b="5" data-i="0" aria-pressed="true">5+0</button><button type="button" data-b="10" data-i="0">10+0</button><button type="button" data-b="15" data-i="10">15+10</button><button type="button" id="customBtn">Personnalisée</button>
+</div>
+<div class="custom" id="custom" hidden>
+<label for="cm">Minutes par joueur<input type="number" id="cm" min="0.25" max="300" step="0.25" value="25" inputmode="decimal"></label>
+<label for="ci">Incrément (s)<input type="number" id="ci" min="0" max="120" step="1" value="5" inputmode="numeric"></label>
+<button type="button" id="setCustom">Valider</button>
+</div>
+
+<div class="board" id="board" aria-label="Pendule d'échecs">
+<button type="button" class="half top" id="h0" aria-describedby="live"><span class="time" id="t0">5:00</span><span class="sub" id="m0">Coups 0</span></button>
+<div class="bar"><button type="button" id="pause" disabled>Pause</button><button type="button" id="reset">Remise à zéro</button><button type="button" id="snd" aria-pressed="true">Son activé</button><button type="button" id="full">Plein écran</button></div>
+<button type="button" class="half bot" id="h1" aria-describedby="live"><span class="time" id="t1">5:00</span><span class="sub" id="m1">Coups 0</span></button>
+</div>
+<p class="status" id="live" aria-live="polite">Touchez une moitié pour lancer la pendule de votre adversaire.</p>
+<p class="status" id="wake">Clavier : Espace ou Entrée appuie sur la pendule qui tourne, P met en pause.</p>
+
+<h2>Comment utiliser cette pendule</h2>
+<ol><li>Choisissez une cadence. 1+0 est du bullet, 3+2 et 5+0 du blitz, 10+0 et 15+10 du rapide. Personnalisée règle autant de minutes que vous voulez par joueur et un incrément Fischer de 0 à 120 secondes.</li>
+<li>Posez l'appareil à plat entre les joueurs. La moitié du haut est à l'envers pour que le joueur d'en face puisse la lire.</li>
+<li>Le joueur qui a les Noirs touche sa moitié pour lancer la pendule des Blancs. Ensuite, touchez votre propre moitié à la fin de chaque coup ; cela arrête votre temps et lance celui de l'adversaire.</li>
+<li>Pause arrête les deux pendules, pour une interruption ou une réclamation. Touchez Reprendre pour continuer avec le même joueur au trait.</li>
+<li>Quand une pendule atteint zéro, sa moitié devient rouge et affiche le drapeau. Ce joueur perd au temps, sauf si l'adversaire ne peut pas mater.</li></ol>
+<p>Plein écran masque tout sauf la pendule. Sur iPhone, où les pages web ne peuvent pas passer vraiment en plein écran, elle remplit la fenêtre du navigateur ; touchez Quitter pour en sortir.</p>
+<h2>Ce que signifient les chiffres</h2>
+<p>Une cadence comme <strong>15+10</strong> signifie 15 minutes par joueur plus un <strong>incrément Fischer</strong> de 10 secondes : après chaque coup joué, 10 secondes s'ajoutent à votre pendule. Avec un incrément, vous ne pouvez pas perdre au temps tant que chaque coup prend moins que l'incrément. Le grand nombre est votre temps restant ; sous 20 secondes, il affiche les dixièmes. <strong>Coups</strong> compte les coups joués par chaque joueur. Un bip court retentit quand un joueur passe sous 10 secondes, s'il avait plus au départ, et un plus long à la chute du drapeau.</p>
+<p>Deux sécurités viennent de l'app Clockfall : un second toucher moins de 0,15 s après un appui accepté est ignoré, pour qu'un rebond ne relance pas votre pendule, et toucher la moitié qui ne tourne pas ne fait rien. Pour choisir une cadence, lisez <a href="chess-time-controls.html">les cadences aux échecs expliquées</a>, et pour l'étiquette, <a href="../how-to-use-a-chess-clock.html">comment utiliser une pendule d'échecs</a> (en anglais).</p>
+
+<h2 id="faq">Questions fréquentes</h2>
+<h3>Que signifie 3+2 sur une pendule d'échecs ?</h3>
+<p>3+2 sur une pendule d'échecs signifie 3 minutes par joueur au départ, plus un incrément Fischer de 2 secondes ajouté à votre pendule chaque fois que vous terminez un coup.</p>
+<h3>Qui appuie en premier sur la pendule ?</h3>
+<p>C'est le joueur qui a les Noirs qui appuie en premier sur la pendule, pour lancer celle des Blancs. Sur cette page, toucher une moitié avant la partie lance la pendule de votre adversaire.</p>
+<h3>L'écran de mon téléphone va-t-il s'éteindre pendant la partie ?</h3>
+<p>L'écran reste allumé tant qu'une pendule tourne dans les navigateurs compatibles avec l'API Screen Wake Lock, dont Safari récent sur iPhone et Chrome. La note sous la pendule indique si cela a fonctionné.</p>
+<h3>Que se passe-t-il si je touche deux fois par erreur ?</h3>
+<p>Un second toucher moins de 0,15 seconde après un appui accepté est ignoré, donc un rebond ne peut pas relancer votre propre pendule. Les touchers sur le côté qui ne tourne pas sont aussi ignorés.</p>
+<h3>La pendule continue-t-elle si je change d'onglet ?</h3>
+<p>Oui, la pendule continue si vous changez d'onglet. Le temps est mesuré sur l'horloge du système, pas compté en ticks, donc l'affichage est juste à votre retour. Gardez la page ouverte pendant la partie.</p>
+
+<div class="cta"><h2 style="margin-top:0">La version complète sur iPhone</h2><p><strong>Clockfall</strong> est cette pendule en app iPhone gratuite qui fonctionne hors ligne et garde l'écran allumé : 15 cadences intégrées de 1 minute au 90 | 30 de la FIDE avec 30 minutes de plus au 40e coup, un son et une vibration à chaque appui, un avertissement à 10 secondes, la prise en charge de VoiceOver et aucune publicité. Clockfall Pro, un achat unique, ajoute des cadences personnalisées avec délai Bronstein ou simple et un second contrôle de temps, un chrono de jeux de société pour 3 à 8 joueurs et l'historique des parties.</p><p><a class="btn" href="https://apps.apple.com/app/id6848892904?ct=web-clockfall-fr">Obtenir Clockfall dans l'App Store</a></p></div>
+<p><a href="./">← Clockfall, la pendule d'échecs</a> · <a href="chess-time-controls.html">Les cadences aux échecs</a> · <a href="../how-to-use-a-chess-clock.html">Comment utiliser une pendule d'échecs (en anglais)</a></p>
+<footer>© 2026 Scott Zhu (nom de développeur sur l'App Store : 建慧 朱) · <a href="../privacy">Confidentialité</a> · <a href="../support">Assistance</a> · <a href="https://scottzhu.com/apps.html">Autres apps</a><!--langs--><br><span class="langs"><a href="../online-chess-clock.html" hreflang="en" lang="en">English</a> · <a href="../de/online-chess-clock.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/online-chess-clock.html" hreflang="es" lang="es">Español</a> · <span lang="fr" aria-current="page">Français</span> · <a href="../ja/online-chess-clock.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/online-chess-clock.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/online-chess-clock.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/online-chess-clock.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../clock.js"></script>
+<script>
+(function () {
+  'use strict';
+  var C = window.ChessClockCore, $ = function (id) { return document.getElementById(id); };
+  var now = function () { return performance.now(); };
+  var base = 5, inc = 0, clock = new C.Clock(base * 60000, 0), raf = null, ctx = null, sound = true, lock = null, isFull = false, kbAt = -1e9;
+  var halves = [$('h0'), $('h1')], board = $('board');
+  function label(b, i) { return b + '+' + i; }
+  function tone(f, d, v) {
+    if (!sound) return;
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+      if (!ctx) ctx = new AC(); if (ctx.state === 'suspended') ctx.resume();
+      var o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime;
+      o.frequency.value = f; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v || 0.3, t + 0.005);
+      g.gain.setValueAtTime(v || 0.3, t + d - 0.01); g.gain.linearRampToValueAtTime(0, t + d);
+      o.connect(g); g.connect(ctx.destination); o.start(t); o.stop(t + d + 0.02);
+    } catch (e) {}
+  }
+  function wake(on) {
+    if (on) {
+      if (!('wakeLock' in navigator)) { $('wake').textContent = 'Ce navigateur ne peut pas garder l\'écran allumé. Réglez le verrouillage automatique sur Jamais pendant la partie.'; return; }
+      if (lock) return;
+      navigator.wakeLock.request('screen').then(function (l) {
+        lock = l; $('wake').textContent = 'L\'écran reste allumé tant qu\'une pendule tourne.';
+        l.addEventListener('release', function () { lock = null; });
+      }, function () { $('wake').textContent = 'L\'écran peut s\'éteindre : le navigateur a refusé de le garder allumé. Réglez le verrouillage automatique sur Jamais pendant la partie.'; });
+    } else if (lock) { lock.release(); lock = null; }
+  }
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && clock.phase === 'running') wake(true); });
+  function render() {
+    var t = now();
+    if (clock.checkFlag(t)) { tone(440, 1.2, 0.4); wake(false); }
+    var low = clock.checkLowTime(t); if (low !== null) tone(880, 0.25);
+    for (var s = 0; s < 2; s++) {
+      var rem = clock.remaining(s, t), h = halves[s], run = clock.side === s && clock.phase === 'running';
+      $('t' + s).textContent = C.format(rem);
+      var flag = clock.phase === 'flagged' && clock.side === s;
+      $('m' + s).textContent = flag ? 'Drapeau tombé : temps écoulé' : (clock.phase === 'paused' && clock.side === s ? 'En pause · ' : '') + 'Coups ' + clock.moves[s];
+      h.classList.toggle('run', run || (clock.phase === 'paused' && clock.side === s));
+      h.classList.toggle('low', rem <= C.LOW_TIME);
+      h.classList.toggle('flag', flag);
+      h.setAttribute('aria-label', 'Joueur du ' + (s ? 'bas' : 'haut') + ', ' + C.format(rem) + ' restant, ' + clock.moves[s] + ' coups' + (run ? ', sa pendule tourne' : '') + (flag ? ', drapeau tombé' : ''));
+    }
+    $('pause').disabled = !(clock.phase === 'running' || clock.phase === 'paused');
+    $('pause').textContent = clock.phase === 'paused' ? 'Reprendre' : 'Pause';
+    if (clock.phase === 'running') raf = requestAnimationFrame(render); else raf = null;
+  }
+  function loop() { if (!raf) raf = requestAnimationFrame(render); }
+  function announce(m) { $('live').textContent = m; }
+  function press(s) {
+    var was = clock.phase;
+    if (!clock.press(s, now())) { render(); return; }
+    tone(1500, 0.03, 0.25); if (navigator.vibrate) navigator.vibrate(15);
+    if (was === 'ready') { wake(true); announce('La pendule du joueur du ' + (clock.side ? 'bas' : 'haut') + ' a démarré.'); }
+    else announce('Au joueur du ' + (clock.side ? 'bas' : 'haut') + ' de jouer.');
+    loop(); render();
+  }
+  halves.forEach(function (h, s) {
+    h.addEventListener('pointerdown', function (e) { if (e.button === 0) { e.preventDefault(); press(s); } });
+    h.addEventListener('click', function (e) { if (e.detail === 0 && now() - kbAt > 1000) press(s); }); // VoiceOver/switch activation
+  });
+  board.addEventListener('keydown', function (e) {
+    if ((e.key === ' ' || e.key === 'Enter') && e.target.classList.contains('half')) {
+      e.preventDefault(); kbAt = now();
+      press(clock.phase === 'running' ? clock.side : (e.target === halves[0] ? 0 : 1));
+    }
+  });
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'p' || e.key === 'P') && !/INPUT|TEXTAREA/.test(e.target.tagName)) togglePause();
+    if (e.key === 'Escape' && isFull) setFull(false);
+  });
+  function togglePause() {
+    if (clock.phase === 'running') { clock.pause(now()); wake(false); announce('En pause.'); }
+    else if (clock.phase === 'paused') { clock.resume(now()); wake(true); announce('Reprise.'); loop(); }
+    render();
+  }
+  $('pause').addEventListener('click', togglePause);
+  function newGame(b, i) {
+    base = b; inc = i; clock = new C.Clock(Math.round(b * 60000), i * 1000); wake(false);
+    announce(label(b, i) + ' réglé. Touchez une moitié pour lancer la pendule de votre adversaire.'); render();
+  }
+  function inGame() { return clock.phase === 'running' || clock.phase === 'paused'; }
+  $('reset').addEventListener('click', function () { if (!inGame() || confirm('Remettre les pendules à zéro ?')) newGame(base, inc); });
+  $('snd').addEventListener('click', function () { sound = !sound; this.setAttribute('aria-pressed', sound); this.textContent = sound ? 'Son activé' : 'Son coupé'; });
+  var pbtns = Array.prototype.slice.call(document.querySelectorAll('#presets button'));
+  function select(btn) { pbtns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); }); }
+  pbtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.id === 'customBtn') { select(b); $('custom').hidden = false; $('cm').focus(); return; }
+      if (inGame() && !confirm('Commencer une nouvelle partie en ' + b.textContent + ' ?')) return;
+      $('custom').hidden = true; select(b); newGame(+b.dataset.b, +b.dataset.i);
+    });
+  });
+  $('setCustom').addEventListener('click', function () {
+    var m = parseFloat($('cm').value), i = parseInt($('ci').value, 10);
+    if (!(m >= 0.25 && m <= 300) || !(i >= 0 && i <= 120)) { announce('Utilisez de 0,25 à 300 minutes et de 0 à 120 secondes d\'incrément.'); return; }
+    if (inGame() && !confirm('Commencer une nouvelle partie en ' + label(m, i) + ' ?')) return;
+    newGame(m, i);
+  });
+  function setFull(on) {
+    isFull = on; $('full').textContent = on ? 'Quitter' : 'Plein écran';
+    if (on) {
+      var rf = board.requestFullscreen || board.webkitRequestFullscreen;
+      if (rf) { try { var p = rf.call(board); if (p && p.catch) p.catch(function () { board.classList.add('full'); }); } catch (e) { board.classList.add('full'); } }
+      else board.classList.add('full');
+    } else {
+      board.classList.remove('full');
+      var d = document; if (d.fullscreenElement || d.webkitFullscreenElement) (d.exitFullscreen || d.webkitExitFullscreen).call(d);
+    }
+  }
+  $('full').addEventListener('click', function () { setFull(!isFull); });
+  document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement && !board.classList.contains('full')) { isFull = false; $('full').textContent = 'Plein écran'; } });
+  render();
+})();
+</script>
+</body></html>

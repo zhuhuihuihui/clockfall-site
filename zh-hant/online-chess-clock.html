@@ -1,0 +1,180 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>線上西洋棋棋鐘：瀏覽器裡免費使用</title>
+<meta name="description" content="免費線上西洋棋棋鐘，適用於手機或筆電：兩個大按區，1+0 到 15+10 預設或自訂用時，費雪加秒、暫停和落旗。">
+<meta name="apple-itunes-app" content="app-id=6848892904">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="線上西洋棋棋鐘：瀏覽器裡免費使用"><meta property="og:description" content="免費線上西洋棋棋鐘，適用於手機或筆電：兩個大按區，1+0 到 15+10 預設或自訂用時，費雪加秒、暫停和落旗。">
+<meta property="og:url" content="https://scottzhu.com/clockfall-site/zh-hant/online-chess-clock.html"><meta property="og:image" content="https://scottzhu.com/clockfall-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="線上西洋棋棋鐘：瀏覽器裡免費使用">
+<meta name="twitter:description" content="免費線上西洋棋棋鐘，適用於手機或筆電：兩個大按區，1+0 到 15+10 預設或自訂用時，費雪加秒、暫停和落旗。"><meta name="twitter:image" content="https://scottzhu.com/clockfall-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/clockfall-site/zh-hant/online-chess-clock.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/clockfall-site/online-chess-clock.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/clockfall-site/de/online-chess-clock.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/clockfall-site/es/online-chess-clock.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/clockfall-site/fr/online-chess-clock.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/clockfall-site/ja/online-chess-clock.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/clockfall-site/ko/online-chess-clock.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/clockfall-site/zh-hans/online-chess-clock.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/clockfall-site/zh-hant/online-chess-clock.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/clockfall-site/online-chess-clock.html"><meta property="og:locale" content="zh_TW"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "線上西洋棋棋鐘", "url": "https://scottzhu.com/clockfall-site/zh-hant/online-chess-clock.html", "description": "免費線上西洋棋棋鐘，適用於手機或筆電：兩個大按區，1+0 到 15+10 預設或自訂用時，費雪加秒、暫停和歸零落旗。", "applicationCategory": "GameApplication", "operatingSystem": "Any", "browserRequirements": "需要 JavaScript。", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}, "inLanguage": "zh-Hant"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hant", "mainEntity": [{"@type": "Question", "name": "棋鐘上的 3+2 是什麼意思？", "acceptedAnswer": {"@type": "Answer", "text": "棋鐘上的 3+2 表示開局每人 3 分鐘，你每走完一步，鐘上再加 2 秒費雪加秒。"}}, {"@type": "Question", "name": "誰先按鐘？", "acceptedAnswer": {"@type": "Answer", "text": "先按鐘的是執黑的棋手，用來開始白方的鐘。在這個頁面上，開局前點任意一半都會開始對手的鐘。"}}, {"@type": "Question", "name": "對局中手機螢幕會熄滅嗎？", "acceptedAnswer": {"@type": "Answer", "text": "在支援 Screen Wake Lock API 的瀏覽器中（包括 iPhone 上的新版 Safari 和 Chrome），棋鐘走動時這個頁面會保持螢幕常亮。棋鐘下方的提示會說明是否成功。"}}, {"@type": "Question", "name": "不小心點了兩次會怎樣？", "acceptedAnswer": {"@type": "Answer", "text": "被接受的按鐘後 0.15 秒內的第二次點按會被忽略，所以手指彈跳不會讓你自己的鐘再次開始。點沒在走的一側也會被忽略。"}}, {"@type": "Question", "name": "切換標籤頁後棋鐘還準嗎？", "acceptedAnswer": {"@type": "Answer", "text": "準，切換標籤頁後棋鐘依然準確。時間按系統時鐘計算，而不是靠計數累加，所以你回來時顯示是對的。對局時請保持頁面開啟。"}}]}</script>
+</head><body><main>
+<nav><a href="./">Clockfall</a><a href="online-chess-clock.html">線上棋鐘</a><a href="chess-time-controls.html">比賽用時</a><a href="../how-to-use-a-chess-clock.html">棋鐘規則</a><a href="../support">支援</a></nav>
+<p class="k">免費工具 · 在瀏覽器中執行</p>
+<h1>線上西洋棋棋鐘</h1>
+<p>選一種用時，把手機或筆電放在棋盤旁，每走完一步就點自己那一半。</p>
+
+<div class="presets" role="group" aria-label="用時" id="presets">
+<button type="button" data-b="1" data-i="0">1+0</button><button type="button" data-b="3" data-i="2">3+2</button><button type="button" data-b="5" data-i="0" aria-pressed="true">5+0</button><button type="button" data-b="10" data-i="0">10+0</button><button type="button" data-b="15" data-i="10">15+10</button><button type="button" id="customBtn">自訂</button>
+</div>
+<div class="custom" id="custom" hidden>
+<label for="cm">每人分鐘數<input type="number" id="cm" min="0.25" max="300" step="0.25" value="25" inputmode="decimal"></label>
+<label for="ci">加秒（秒）<input type="number" id="ci" min="0" max="120" step="1" value="5" inputmode="numeric"></label>
+<button type="button" id="setCustom">設定</button>
+</div>
+
+<div class="board" id="board" aria-label="西洋棋棋鐘">
+<button type="button" class="half top" id="h0" aria-describedby="live"><span class="time" id="t0">5:00</span><span class="sub" id="m0">步數 0</span></button>
+<div class="bar"><button type="button" id="pause" disabled>暫停</button><button type="button" id="reset">重置</button><button type="button" id="snd" aria-pressed="true">聲音開</button><button type="button" id="full">全屏</button></div>
+<button type="button" class="half bot" id="h1" aria-describedby="live"><span class="time" id="t1">5:00</span><span class="sub" id="m1">步數 0</span></button>
+</div>
+<p class="status" id="live" aria-live="polite">點任意一半即可開始對手的鐘。</p>
+<p class="status" id="wake">鍵盤：空格或回車按下正在走的鐘，P 暫停。</p>
+
+<h2>如何使用這個棋鐘</h2>
+<ol><li>選擇用時。1+0 是超快棋，3+2 和 5+0 是快棋，10+0 和 15+10 是快速棋。自訂可設定每人任意分鐘數和 0 到 120 秒的費雪加秒。</li>
+<li>把裝置平放在兩位棋手之間。上半部分是倒過來顯示的，方便對面的棋手看。</li>
+<li>執黑的棋手點自己那一半，開始白方的鐘。之後每走完一步就點自己那一半，這會停下你的時間並開始對手的時間。</li>
+<li>暫停會讓兩個鐘都停下，用於中斷或申訴。點「繼續」，仍由同一位棋手走棋。</li>
+<li>鐘走到零時，那一半會變紅並顯示落旗。除非對手無法將死，否則該棋手超時判負。</li></ol>
+<p>全屏只顯示棋鐘。在 iPhone 上，網頁無法真正全屏，所以會鋪滿瀏覽器視窗；點「退出」即可返回。</p>
+<h2>數字的含義</h2>
+<p>像 <strong>15+10</strong> 這樣的用時表示每人 15 分鐘，外加 10 秒的<strong>費雪加秒</strong>：你每走完一步，鐘上就加 10 秒。有加秒時，只要每步用時少於加秒，就不會超時。大數字是你的剩餘時間；不足 20 秒時顯示到十分之一秒。<strong>步數</strong>統計每位棋手已走的步數。開局時多於 10 秒的棋手降到 10 秒以下時會響一聲短促的提示音，落旗時響一聲長音。</p>
+<p>兩項保護來自 Clockfall App：被接受的按鐘後 0.15 秒內的第二次點按會被忽略，手指彈跳不會讓你的鐘重新開始；點沒在走的那一半不會有任何作用。選擇用時請看<a href="chess-time-controls.html">西洋棋比賽用時詳解</a>，禮儀請看<a href="../how-to-use-a-chess-clock.html">如何使用棋鐘</a>（英文）。</p>
+
+<h2 id="faq">常見問題</h2>
+<h3>棋鐘上的 3+2 是什麼意思？</h3>
+<p>棋鐘上的 3+2 表示開局每人 3 分鐘，你每走完一步，鐘上再加 2 秒費雪加秒。</p>
+<h3>誰先按鐘？</h3>
+<p>先按鐘的是執黑的棋手，用來開始白方的鐘。在這個頁面上，開局前點任意一半都會開始對手的鐘。</p>
+<h3>對局中手機螢幕會熄滅嗎？</h3>
+<p>在支援 Screen Wake Lock API 的瀏覽器中（包括 iPhone 上的新版 Safari 和 Chrome），棋鐘走動時這個頁面會保持螢幕常亮。棋鐘下方的提示會說明是否成功。</p>
+<h3>不小心點了兩次會怎樣？</h3>
+<p>被接受的按鐘後 0.15 秒內的第二次點按會被忽略，所以手指彈跳不會讓你自己的鐘再次開始。點沒在走的一側也會被忽略。</p>
+<h3>切換標籤頁後棋鐘還準嗎？</h3>
+<p>準，切換標籤頁後棋鐘依然準確。時間按系統時鐘計算，而不是靠計數累加，所以你回來時顯示是對的。對局時請保持頁面開啟。</p>
+
+<div class="cta"><h2 style="margin-top:0">在 iPhone 上獲取完整版</h2><p><strong>Clockfall</strong> 是這個棋鐘的免費 iPhone App 版，可離線使用並保持螢幕常亮：內建 15 種用時，從 1 分鐘到國際棋聯的 90 | 30（第 40 步後再加 30 分鐘），每次按鐘都有聲音和觸感反饋，剩 10 秒提醒，支援 VoiceOver，沒有廣告。Clockfall Pro 一次購買，增加可配布朗斯坦延時或簡單延時和第二階段用時的自訂用時、3 到 8 人桌遊計時器以及對局記錄。</p><p><a class="btn" href="https://apps.apple.com/app/id6848892904?ct=web-clockfall-zh-hant">在 App Store 獲取 Clockfall</a></p></div>
+<p><a href="./">← 西洋棋棋鐘 App Clockfall</a> · <a href="chess-time-controls.html">西洋棋比賽用時</a> · <a href="../how-to-use-a-chess-clock.html">如何使用棋鐘（英文）</a></p>
+<footer>© 2026 Scott Zhu（App Store 開發者名稱：建慧 朱） · <a href="../privacy">隱私權</a> · <a href="../support">支援</a> · <a href="https://scottzhu.com/apps.html">更多 App</a><!--langs--><br><span class="langs"><a href="../online-chess-clock.html" hreflang="en" lang="en">English</a> · <a href="../de/online-chess-clock.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/online-chess-clock.html" hreflang="es" lang="es">Español</a> · <a href="../fr/online-chess-clock.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/online-chess-clock.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/online-chess-clock.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/online-chess-clock.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <span lang="zh-Hant" aria-current="page">繁體中文</span></span><!--/langs--></footer></main>
+<script src="../clock.js"></script>
+<script>
+(function () {
+  'use strict';
+  var C = window.ChessClockCore, $ = function (id) { return document.getElementById(id); };
+  var now = function () { return performance.now(); };
+  var base = 5, inc = 0, clock = new C.Clock(base * 60000, 0), raf = null, ctx = null, sound = true, lock = null, isFull = false, kbAt = -1e9;
+  var halves = [$('h0'), $('h1')], board = $('board');
+  function label(b, i) { return b + '+' + i; }
+  function tone(f, d, v) {
+    if (!sound) return;
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+      if (!ctx) ctx = new AC(); if (ctx.state === 'suspended') ctx.resume();
+      var o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime;
+      o.frequency.value = f; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v || 0.3, t + 0.005);
+      g.gain.setValueAtTime(v || 0.3, t + d - 0.01); g.gain.linearRampToValueAtTime(0, t + d);
+      o.connect(g); g.connect(ctx.destination); o.start(t); o.stop(t + d + 0.02);
+    } catch (e) {}
+  }
+  function wake(on) {
+    if (on) {
+      if (!('wakeLock' in navigator)) { $('wake').textContent = '此瀏覽器無法保持螢幕常亮。對局時請把自動鎖定設為「永不」。'; return; }
+      if (lock) return;
+      navigator.wakeLock.request('screen').then(function (l) {
+        lock = l; $('wake').textContent = '棋鐘走動時螢幕保持常亮。';
+        l.addEventListener('release', function () { lock = null; });
+      }, function () { $('wake').textContent = '螢幕可能會熄滅：瀏覽器拒絕保持常亮。對局時請把自動鎖定設為「永不」。'; });
+    } else if (lock) { lock.release(); lock = null; }
+  }
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && clock.phase === 'running') wake(true); });
+  function render() {
+    var t = now();
+    if (clock.checkFlag(t)) { tone(440, 1.2, 0.4); wake(false); }
+    var low = clock.checkLowTime(t); if (low !== null) tone(880, 0.25);
+    for (var s = 0; s < 2; s++) {
+      var rem = clock.remaining(s, t), h = halves[s], run = clock.side === s && clock.phase === 'running';
+      $('t' + s).textContent = C.format(rem);
+      var flag = clock.phase === 'flagged' && clock.side === s;
+      $('m' + s).textContent = flag ? '落旗：超時' : (clock.phase === 'paused' && clock.side === s ? '已暫停 · ' : '') + '步數 ' + clock.moves[s];
+      h.classList.toggle('run', run || (clock.phase === 'paused' && clock.side === s));
+      h.classList.toggle('low', rem <= C.LOW_TIME);
+      h.classList.toggle('flag', flag);
+      h.setAttribute('aria-label', (s ? '下方' : '上方') + '棋手，剩餘 ' + C.format(rem) + '，' + clock.moves[s] + ' 步' + (run ? '，正在走鐘' : '') + (flag ? '，已落旗' : ''));
+    }
+    $('pause').disabled = !(clock.phase === 'running' || clock.phase === 'paused');
+    $('pause').textContent = clock.phase === 'paused' ? '繼續' : '暫停';
+    if (clock.phase === 'running') raf = requestAnimationFrame(render); else raf = null;
+  }
+  function loop() { if (!raf) raf = requestAnimationFrame(render); }
+  function announce(m) { $('live').textContent = m; }
+  function press(s) {
+    var was = clock.phase;
+    if (!clock.press(s, now())) { render(); return; }
+    tone(1500, 0.03, 0.25); if (navigator.vibrate) navigator.vibrate(15);
+    if (was === 'ready') { wake(true); announce((clock.side ? '下方' : '上方') + '棋手的鐘開始走了。'); }
+    else announce('輪到' + (clock.side ? '下方' : '上方') + '棋手走棋。');
+    loop(); render();
+  }
+  halves.forEach(function (h, s) {
+    h.addEventListener('pointerdown', function (e) { if (e.button === 0) { e.preventDefault(); press(s); } });
+    h.addEventListener('click', function (e) { if (e.detail === 0 && now() - kbAt > 1000) press(s); }); // VoiceOver/switch activation
+  });
+  board.addEventListener('keydown', function (e) {
+    if ((e.key === ' ' || e.key === 'Enter') && e.target.classList.contains('half')) {
+      e.preventDefault(); kbAt = now();
+      press(clock.phase === 'running' ? clock.side : (e.target === halves[0] ? 0 : 1));
+    }
+  });
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'p' || e.key === 'P') && !/INPUT|TEXTAREA/.test(e.target.tagName)) togglePause();
+    if (e.key === 'Escape' && isFull) setFull(false);
+  });
+  function togglePause() {
+    if (clock.phase === 'running') { clock.pause(now()); wake(false); announce('已暫停。'); }
+    else if (clock.phase === 'paused') { clock.resume(now()); wake(true); announce('已繼續。'); loop(); }
+    render();
+  }
+  $('pause').addEventListener('click', togglePause);
+  function newGame(b, i) {
+    base = b; inc = i; clock = new C.Clock(Math.round(b * 60000), i * 1000); wake(false);
+    announce(label(b, i) + ' 已設定。點任意一半即可開始對手的鐘。'); render();
+  }
+  function inGame() { return clock.phase === 'running' || clock.phase === 'paused'; }
+  $('reset').addEventListener('click', function () { if (!inGame() || confirm('重置棋鐘？')) newGame(base, inc); });
+  $('snd').addEventListener('click', function () { sound = !sound; this.setAttribute('aria-pressed', sound); this.textContent = sound ? '聲音開' : '聲音關'; });
+  var pbtns = Array.prototype.slice.call(document.querySelectorAll('#presets button'));
+  function select(btn) { pbtns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); }); }
+  pbtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.id === 'customBtn') { select(b); $('custom').hidden = false; $('cm').focus(); return; }
+      if (inGame() && !confirm('以 ' + b.textContent + ' 開始新對局？')) return;
+      $('custom').hidden = true; select(b); newGame(+b.dataset.b, +b.dataset.i);
+    });
+  });
+  $('setCustom').addEventListener('click', function () {
+    var m = parseFloat($('cm').value), i = parseInt($('ci').value, 10);
+    if (!(m >= 0.25 && m <= 300) || !(i >= 0 && i <= 120)) { announce('請輸入 0.25 到 300 分鐘，加秒 0 到 120 秒。'); return; }
+    if (inGame() && !confirm('以 ' + label(m, i) + ' 開始新對局？')) return;
+    newGame(m, i);
+  });
+  function setFull(on) {
+    isFull = on; $('full').textContent = on ? '退出' : '全屏';
+    if (on) {
+      var rf = board.requestFullscreen || board.webkitRequestFullscreen;
+      if (rf) { try { var p = rf.call(board); if (p && p.catch) p.catch(function () { board.classList.add('full'); }); } catch (e) { board.classList.add('full'); } }
+      else board.classList.add('full');
+    } else {
+      board.classList.remove('full');
+      var d = document; if (d.fullscreenElement || d.webkitFullscreenElement) (d.exitFullscreen || d.webkitExitFullscreen).call(d);
+    }
+  }
+  $('full').addEventListener('click', function () { setFull(!isFull); });
+  document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement && !board.classList.contains('full')) { isFull = false; $('full').textContent = '全屏'; } });
+  render();
+})();
+</script>
+</body></html>

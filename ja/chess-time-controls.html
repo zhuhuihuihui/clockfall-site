@@ -1,0 +1,47 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>チェスの持ち時間を解説：ブリッツ、ラピッド、フィッシャー加算</title>
+<meta name="description" content="ブレット、ブリッツ、ラピッド、クラシカルの違い、3+2の意味、フィッシャー加算・ブロンスタイン方式・シンプルディレイの違いをFIDEの定義とともに解説。">
+<meta name="apple-itunes-app" content="app-id=6848892904">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="チェスの持ち時間を解説：ブリッツ、ラピッド、フィッシャー加算"><meta property="og:description" content="ブレット、ブリッツ、ラピッド、クラシカルの違い、3+2の意味、フィッシャー加算・ブロンスタイン方式・シンプルディレイの違いをFIDEの定義とともに解説。">
+<meta property="og:url" content="https://scottzhu.com/clockfall-site/ja/chess-time-controls.html"><meta property="og:image" content="https://scottzhu.com/clockfall-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="チェスの持ち時間を解説：ブリッツ、ラピッド、フィッシャー加算">
+<meta name="twitter:description" content="ブレット、ブリッツ、ラピッド、クラシカルの違い、3+2の意味、フィッシャー加算・ブロンスタイン方式・シンプルディレイの違いをFIDEの定義とともに解説。"><meta name="twitter:image" content="https://scottzhu.com/clockfall-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/clockfall-site/ja/chess-time-controls.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/clockfall-site/chess-time-controls.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/clockfall-site/de/chess-time-controls.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/clockfall-site/es/chess-time-controls.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/clockfall-site/fr/chess-time-controls.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/clockfall-site/ja/chess-time-controls.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/clockfall-site/ko/chess-time-controls.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/clockfall-site/zh-hans/chess-time-controls.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/clockfall-site/zh-hant/chess-time-controls.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/clockfall-site/chess-time-controls.html"><meta property="og:locale" content="ja_JP"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "チェスの持ち時間を解説：ブリッツ、ラピッド、フィッシャー加算", "description": "ブレット、ブリッツ、ラピッド、クラシカルの違い、3+2の意味、フィッシャー加算・ブロンスタイン方式・シンプルディレイの違いをFIDEの定義とともに解説。", "image": "https://scottzhu.com/clockfall-site/shot.jpg", "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}, "datePublished": "2026-12-27", "dateModified": "2026-12-27", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://scottzhu.com/clockfall-site/ja/chess-time-controls.html"}, "inLanguage": "ja"}</script>
+</head><body><main>
+<nav><a href="./">Clockfall</a><a href="online-chess-clock.html">オンライン時計</a><a href="chess-time-controls.html">持ち時間</a><a href="../how-to-use-a-chess-clock.html">対局時計のルール</a><a href="../support">サポート</a></nav>
+<p class="k">ガイド · Clockfall</p>
+<h1>チェスの持ち時間をわかりやすく解説</h1>
+<p>持ち時間（タイムコントロール）は、各プレイヤーが対局に使える時間と、対局中に時間が加算されるかどうかを決めるものです。基本時間と加算で表し、<code>3+2</code>または<code>3 | 2</code>は1人3分、1手ごとに2秒加算という意味です。</p>
+<h2>ブレット、ブリッツ、ラピッド、クラシカル</h2>
+<p>国際チェス連盟（FIDE）は、各プレイヤーが対局全体に使える時間で対局を分類します。加算は対局が60手続くものとして計算します：基本時間＋60×加算。</p>
+<table><tr><th>区分</th><th>FIDEの定義（1人あたり）</th><th>よく使う持ち時間</th></tr>
+<tr><td>ブレット</td><td>FIDEの独立した区分ではない。通常3分未満</td><td>1+0、1+1、2+1</td></tr>
+<tr><td>ブリッツ</td><td>10分以下</td><td>3+0、3+2、5+0、5+3</td></tr>
+<tr><td>ラピッド</td><td>10分超60分未満</td><td>10+0、10+5、15+10、25+10、30+0</td></tr>
+<tr><td>クラシカル（スタンダード）</td><td>60分以上</td><td>60+0、90+30、40手目で30分追加の90+30</td></tr></table>
+<p>つまり3+2はブリッツ（3＋60×2秒＝5分）、15+10はラピッド（15＋10＝25分）です。オンラインのサイトは独自の基準を使うため、同じ持ち時間でもサイトによって区分が変わることがあります。</p>
+<h2>サドンデス</h2>
+<p>加算もディレイもない場合、時間がなくなったプレイヤーの負けです（例外は後述）。サドンデスは単純ですが、時間に追われた乱戦になり、負けの局面が時計で勝ちになることもあります。</p>
+<h2>フィッシャー加算</h2>
+<p>ボビー・フィッシャーが考案した方式で、1手ごとに決まった秒数を加算します。時間は貯められるので、早く指せば開始時より時間が増えることもあります。残り1秒で指し続けるような状況がなくなるため、今ではブリッツ、ラピッド、クラシカルで最も一般的な方式です。</p>
+<h2>ブロンスタイン方式</h2>
+<p>デビッド・ブロンスタインにちなんだ方式です。1手指すごとに、その手に使った時間をディレイの範囲内で戻します。5秒のブロンスタイン方式なら、3秒で指した手は消費なし、20秒かかった手は15秒の消費です。フィッシャーと違い、時間が開始時より増えることはありません。</p>
+<h2>シンプルディレイ（米国式ディレイ）</h2>
+<p>US Chessの大会でよく使われます。各手番の始めに、時計はディレイの時間だけ待ってから減り始めます。ディレイ内に指せば時間は減りません。シンプルディレイとブロンスタイン方式は毎手同じ結果になり、表示の仕方が違うだけです。シンプルディレイは先にディレイを数え、ブロンスタインは減らしてから戻します。</p>
+<h2>複数段の持ち時間</h2>
+<p>クラシカルの対局はよく2段階に分かれます。FIDEの標準は最初の40手に90分、その後の残りに30分を追加し、1手目から30秒加算です。40手目を指し終えた時点で追加時間がそのプレイヤーの時計に加わります。</p>
+<h2>時間切れ</h2>
+<p>FIDEのルールでは、時間がなくなったプレイヤーの負けです。ただし相手がどんな合法手の組み合わせでもチェックメイトできない場合は引き分けになります。たとえばキング単騎では時間切れ勝ちはできません。</p>
+<h2>どの持ち時間を選ぶか</h2>
+<ul><li><strong>学習や検討：</strong>15+10以上のラピッドなら考える時間があります。</li>
+<li><strong>クラブの例会：</strong>5+3や10+5なら何局も指せます。</li>
+<li><strong>大会に向けた練習：</strong>出場する大会の持ち時間で指しましょう。</li>
+<li><strong>実力差がある場合：</strong>強い方の持ち時間を短くします。</li></ul>
+<p>今すぐ試したいなら、無料の<a href="online-chess-clock.html">オンラインチェスクロック</a>に1+0、3+2、5+0、10+0、15+10のプリセットと、フィッシャー加算付きのカスタム設定があります。</p>
+<div class="cta"><p><strong>Clockfall</strong>はiPhone用の無料チェスクロックで、ブレットからクラシカルまで15の持ち時間、フィッシャー加算、時間切れのフラグ表示を備えています。ブロンスタイン方式、ディレイ、3〜8人用ボードゲームタイマーはProで使えます。</p><p><a class="btn" href="https://apps.apple.com/app/id6848892904?ct=web-clockfall-ja">App Store でダウンロード</a></p></div>
+<p><a href="./">← チェスクロック Clockfall</a> · <a href="../how-to-use-a-chess-clock.html">チェスクロックの使い方（英語）</a></p>
+<footer>© 2026 Scott Zhu (App Store のデベロッパ名: 建慧 朱) · <a href="../privacy">プライバシー</a> · <a href="../support">サポート</a> · <a href="https://scottzhu.com/apps.html">その他のアプリ</a><!--langs--><br><span class="langs"><a href="../chess-time-controls.html" hreflang="en" lang="en">English</a> · <a href="../de/chess-time-controls.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/chess-time-controls.html" hreflang="es" lang="es">Español</a> · <a href="../fr/chess-time-controls.html" hreflang="fr" lang="fr">Français</a> · <span lang="ja" aria-current="page">日本語</span> · <a href="../ko/chess-time-controls.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/chess-time-controls.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/chess-time-controls.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+</body></html>

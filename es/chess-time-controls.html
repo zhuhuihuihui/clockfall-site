@@ -1,0 +1,47 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ritmos de juego en ajedrez: blitz, rápidas e incremento</title>
+<meta name="description" content="Bullet, blitz, rápidas y clásicas, qué significa 3+2 y en qué se diferencian el incremento Fischer, el retardo Bronstein y el simple, según la FIDE.">
+<meta name="apple-itunes-app" content="app-id=6848892904">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Ritmos de juego en ajedrez: blitz, rápidas e incremento"><meta property="og:description" content="Bullet, blitz, rápidas y clásicas, qué significa 3+2 y en qué se diferencian el incremento Fischer, el retardo Bronstein y el simple, según la FIDE.">
+<meta property="og:url" content="https://scottzhu.com/clockfall-site/es/chess-time-controls.html"><meta property="og:image" content="https://scottzhu.com/clockfall-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Ritmos de juego en ajedrez: blitz, rápidas e incremento">
+<meta name="twitter:description" content="Bullet, blitz, rápidas y clásicas, qué significa 3+2 y en qué se diferencian el incremento Fischer, el retardo Bronstein y el simple, según la FIDE."><meta name="twitter:image" content="https://scottzhu.com/clockfall-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/clockfall-site/es/chess-time-controls.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/clockfall-site/chess-time-controls.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/clockfall-site/de/chess-time-controls.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/clockfall-site/es/chess-time-controls.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/clockfall-site/fr/chess-time-controls.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/clockfall-site/ja/chess-time-controls.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/clockfall-site/ko/chess-time-controls.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/clockfall-site/zh-hans/chess-time-controls.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/clockfall-site/zh-hant/chess-time-controls.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/clockfall-site/chess-time-controls.html"><meta property="og:locale" content="es_ES"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Ritmos de juego en ajedrez: blitz, rápidas e incremento", "description": "Bullet, blitz, rápidas y clásicas, qué significa 3+2 y en qué se diferencian el incremento Fischer, el retardo Bronstein y el retardo simple, con las definiciones de la FIDE.", "image": "https://scottzhu.com/clockfall-site/shot.jpg", "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}, "datePublished": "2026-12-27", "dateModified": "2026-12-27", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://scottzhu.com/clockfall-site/es/chess-time-controls.html"}, "inLanguage": "es"}</script>
+</head><body><main>
+<nav><a href="./">Clockfall</a><a href="online-chess-clock.html">Reloj en línea</a><a href="chess-time-controls.html">Ritmos de juego</a><a href="../how-to-use-a-chess-clock.html">Reglas del reloj</a><a href="../support">Soporte</a></nav>
+<p class="k">Guía · Clockfall</p>
+<h1>Los ritmos de juego en ajedrez, explicados</h1>
+<p>Un ritmo de juego dice cuánto tiempo tiene cada jugador para la partida y si se añade tiempo durante ella. Se escribe como tiempo base e incremento: <code>3+2</code> o <code>3 | 2</code> significa 3 minutos por jugador, más 2 segundos tras cada jugada.</p>
+<h2>Bullet, blitz, rápidas y clásicas</h2>
+<p>La FIDE, la federación internacional de ajedrez, clasifica las partidas por el tiempo que tiene cada jugador para toda la partida, contando el incremento como si la partida durase 60 jugadas: tiempo base + 60 × incremento.</p>
+<table><tr><th>Categoría</th><th>Definición de la FIDE (por jugador)</th><th>Ritmos habituales</th></tr>
+<tr><td>Bullet</td><td>No es una categoría FIDE aparte; normalmente menos de 3 minutos</td><td>1+0, 1+1, 2+1</td></tr>
+<tr><td>Blitz</td><td>10 minutos o menos</td><td>3+0, 3+2, 5+0, 5+3</td></tr>
+<tr><td>Rápidas</td><td>Más de 10 y menos de 60 minutos</td><td>10+0, 10+5, 15+10, 25+10, 30+0</td></tr>
+<tr><td>Clásicas (estándar)</td><td>60 minutos o más</td><td>60+0, 90+30, 90+30 con +30 min en la jugada 40</td></tr></table>
+<p>Así, 3+2 es blitz (3 + 60 × 2 s = 5 minutos) y 15+10 es rápidas (15 + 10 = 25 minutos). Las webs de ajedrez en línea usan sus propios límites, así que un mismo ritmo puede caer en categorías distintas según la web.</p>
+<h2>Muerte súbita</h2>
+<p>Sin incremento ni retardo, el jugador que se queda sin tiempo pierde (con una excepción, abajo). La muerte súbita es sencilla, pero provoca apuros de tiempo en los que una posición perdida se puede ganar con el reloj.</p>
+<h2>Incremento Fischer</h2>
+<p>Propuesto por Bobby Fischer, el incremento suma un número fijo de segundos tras cada jugada. El tiempo se puede acumular: si juegas rápido, tu reloj puede acabar con más tiempo del que empezó. Hoy el incremento es la forma más habitual de jugar blitz, rápidas y clásicas, porque nadie se queda intentando mover con un segundo en el reloj.</p>
+<h2>Retardo Bronstein</h2>
+<p>Lleva el nombre de David Bronstein. Tras cada jugada, el reloj te devuelve el tiempo usado en esa jugada, hasta el valor del retardo. Con un retardo Bronstein de 5 segundos, una jugada de 3 segundos no cuesta nada y una de 20 segundos cuesta 15. A diferencia del Fischer, tu tiempo nunca puede superar el de partida.</p>
+<h2>Retardo simple (retardo de EE. UU.)</h2>
+<p>Habitual en torneos de US Chess. Al empezar cada turno, el reloj espera el retardo antes de empezar a descontar. Si mueves dentro del retardo, tu tiempo no cambia. El retardo simple y el Bronstein dan el mismo resultado en cada jugada; solo lo muestran de otra forma. El simple descuenta primero el retardo, mientras que el Bronstein descuenta y luego devuelve.</p>
+<h2>Varios controles de tiempo</h2>
+<p>Las partidas clásicas suelen tener dos tramos. El ritmo estándar de la FIDE es de 90 minutos para las 40 primeras jugadas y 30 minutos más para el resto, con 30 segundos de incremento desde la jugada 1. Cuando un jugador completa la jugada 40, el tiempo extra se suma a su reloj.</p>
+<h2>Quedarse sin tiempo</h2>
+<p>Según las reglas de la FIDE, el jugador que se queda sin tiempo pierde, salvo que el rival no pueda dar mate con ninguna serie de jugadas legales; en ese caso es tablas. Un rey solo, por ejemplo, no puede ganar por tiempo.</p>
+<h2>Qué ritmo elegir</h2>
+<ul><li><strong>Para aprender o analizar:</strong> rápidas, 15+10 o más, da tiempo para pensar.</li>
+<li><strong>Noche de club:</strong> 5+3 o 10+5 es lo bastante rápido para varias partidas.</li>
+<li><strong>Preparar torneos:</strong> juega el ritmo que use tu torneo.</li>
+<li><strong>Niveles desiguales:</strong> dale menos tiempo al jugador más fuerte.</li></ul>
+<p>¿Quieres probar uno ya? El <a href="online-chess-clock.html">reloj de ajedrez en línea</a> gratis tiene ritmos 1+0, 3+2, 5+0, 10+0 y 15+10, además de tiempo personalizado con incremento Fischer.</p>
+<div class="cta"><p><strong>Clockfall</strong> es un reloj de ajedrez gratis para iPhone con 15 ritmos de bullet a clásico, incremento Fischer y caída de bandera cuando se acaba el tiempo. El Bronstein, el retardo y un temporizador de juegos de mesa de 3 a 8 jugadores están en Pro.</p><p><a class="btn" href="https://apps.apple.com/app/id6848892904?ct=web-clockfall-es">Descargar en el App Store</a></p></div>
+<p><a href="./">← Reloj de ajedrez Clockfall</a> · <a href="../how-to-use-a-chess-clock.html">Cómo usar un reloj de ajedrez (en inglés)</a></p>
+<footer>© 2026 Scott Zhu (nombre de desarrollador en el App Store: 建慧 朱) · <a href="../privacy">Privacidad</a> · <a href="../support">Soporte</a> · <a href="https://scottzhu.com/apps.html">Más apps</a><!--langs--><br><span class="langs"><a href="../chess-time-controls.html" hreflang="en" lang="en">English</a> · <a href="../de/chess-time-controls.html" hreflang="de" lang="de">Deutsch</a> · <span lang="es" aria-current="page">Español</span> · <a href="../fr/chess-time-controls.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/chess-time-controls.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/chess-time-controls.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/chess-time-controls.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/chess-time-controls.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+</body></html>

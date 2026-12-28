@@ -1,0 +1,180 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>オンラインチェスクロック：ブラウザで使える無料の対局時計</title>
+<meta name="description" content="無料のオンラインチェスクロック。スマホやPCで大きな2分割画面をタップ。1+0〜15+10のプリセットや自由設定、フィッシャー加算、一時停止、時間切れ表示。">
+<meta name="apple-itunes-app" content="app-id=6848892904">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="オンラインチェスクロック：ブラウザで使える無料の対局時計"><meta property="og:description" content="無料のオンラインチェスクロック。スマホやPCで大きな2分割画面をタップ。1+0〜15+10のプリセットや自由設定、フィッシャー加算、一時停止、時間切れ表示。">
+<meta property="og:url" content="https://scottzhu.com/clockfall-site/ja/online-chess-clock.html"><meta property="og:image" content="https://scottzhu.com/clockfall-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="オンラインチェスクロック：ブラウザで使える無料の対局時計">
+<meta name="twitter:description" content="無料のオンラインチェスクロック。スマホやPCで大きな2分割画面をタップ。1+0〜15+10のプリセットや自由設定、フィッシャー加算、一時停止、時間切れ表示。"><meta name="twitter:image" content="https://scottzhu.com/clockfall-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/clockfall-site/ja/online-chess-clock.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/clockfall-site/online-chess-clock.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/clockfall-site/de/online-chess-clock.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/clockfall-site/es/online-chess-clock.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/clockfall-site/fr/online-chess-clock.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/clockfall-site/ja/online-chess-clock.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/clockfall-site/ko/online-chess-clock.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/clockfall-site/zh-hans/online-chess-clock.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/clockfall-site/zh-hant/online-chess-clock.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/clockfall-site/online-chess-clock.html"><meta property="og:locale" content="ja_JP"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "オンラインチェスクロック", "url": "https://scottzhu.com/clockfall-site/ja/online-chess-clock.html", "description": "無料のオンラインチェスクロック。スマホやPCで大きな2分割画面をタップ。1+0〜15+10のプリセットや自由設定、フィッシャー加算、一時停止、時間切れ表示。", "applicationCategory": "GameApplication", "operatingSystem": "Any", "browserRequirements": "JavaScriptが必要です。", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}, "inLanguage": "ja"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "チェスクロックの3+2とはどういう意味ですか？", "acceptedAnswer": {"@type": "Answer", "text": "チェスクロックの3+2は、最初の持ち時間が1人3分で、1手指し終えるごとに2秒のフィッシャー加算が自分の時計に加わるという意味です。"}}, {"@type": "Question", "name": "最初に時計を押すのは誰ですか？", "acceptedAnswer": {"@type": "Answer", "text": "最初に時計を押すのは黒番のプレイヤーで、それによって白の時計が動き出します。このページでは、対局前にどちらかの半分をタップすると相手の時計が動き出します。"}}, {"@type": "Question", "name": "対局中にスマホの画面は消えませんか？", "acceptedAnswer": {"@type": "Answer", "text": "iPhoneの最新のSafariやChromeなど、Screen Wake Lock APIに対応したブラウザでは、時計が動いている間このページは画面を点灯したままにします。うまくいったかどうかは時計の下の注記に表示されます。"}}, {"@type": "Question", "name": "うっかり2回タップするとどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "受け付けた押下から0.15秒以内の2回目のタップは無視されるので、指が跳ねても自分の時計が再び動くことはありません。動いていない側のタップも無視されます。"}}, {"@type": "Question", "name": "タブを切り替えても時計は正確ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、タブを切り替えても時計は正確です。時間はティックを数えるのではなくシステム時計で計るので、戻ったときの表示は正しいままです。対局中はページを開いたままにしてください。"}}]}</script>
+</head><body><main>
+<nav><a href="./">Clockfall</a><a href="online-chess-clock.html">オンライン時計</a><a href="chess-time-controls.html">持ち時間</a><a href="../how-to-use-a-chess-clock.html">対局時計のルール</a><a href="../support">サポート</a></nav>
+<p class="k">無料ツール · ブラウザで動作</p>
+<h1>オンラインチェスクロック</h1>
+<p>持ち時間を選び、スマートフォンかノートPCを盤の横に置いて、1手ごとに自分の側をタップします。</p>
+
+<div class="presets" role="group" aria-label="持ち時間" id="presets">
+<button type="button" data-b="1" data-i="0">1+0</button><button type="button" data-b="3" data-i="2">3+2</button><button type="button" data-b="5" data-i="0" aria-pressed="true">5+0</button><button type="button" data-b="10" data-i="0">10+0</button><button type="button" data-b="15" data-i="10">15+10</button><button type="button" id="customBtn">カスタム</button>
+</div>
+<div class="custom" id="custom" hidden>
+<label for="cm">1人あたりの分数<input type="number" id="cm" min="0.25" max="300" step="0.25" value="25" inputmode="decimal"></label>
+<label for="ci">加算（秒）<input type="number" id="ci" min="0" max="120" step="1" value="5" inputmode="numeric"></label>
+<button type="button" id="setCustom">設定</button>
+</div>
+
+<div class="board" id="board" aria-label="チェスクロック">
+<button type="button" class="half top" id="h0" aria-describedby="live"><span class="time" id="t0">5:00</span><span class="sub" id="m0">手数 0</span></button>
+<div class="bar"><button type="button" id="pause" disabled>一時停止</button><button type="button" id="reset">リセット</button><button type="button" id="snd" aria-pressed="true">音オン</button><button type="button" id="full">全画面</button></div>
+<button type="button" class="half bot" id="h1" aria-describedby="live"><span class="time" id="t1">5:00</span><span class="sub" id="m1">手数 0</span></button>
+</div>
+<p class="status" id="live" aria-live="polite">どちらかの半分をタップすると相手の時計が動き出します。</p>
+<p class="status" id="wake">キーボード：スペースかEnterで動いている時計を押し、Pで一時停止します。</p>
+
+<h2>このチェスクロックの使い方</h2>
+<ol><li>持ち時間を選びます。1+0はブレット、3+2と5+0はブリッツ、10+0と15+10はラピッドです。カスタムでは1人あたりの分数と0〜120秒のフィッシャー加算を自由に設定できます。</li>
+<li>端末をプレイヤーの間に平らに置きます。上半分は逆さまに表示されるので、向かいのプレイヤーも読めます。</li>
+<li>黒番のプレイヤーが自分の側をタップして白の時計を動かします。その後は、指し終えたら自分の側をタップします。自分の時計が止まり、相手の時計が動き出します。</li>
+<li>一時停止は中断や裁定のために両方の時計を止めます。「再開」をタップすると同じプレイヤーの手番から続きます。</li>
+<li>時計がゼロになると、その側が赤くなりフラグを表示します。相手がチェックメイトできない場合を除き、そのプレイヤーの時間切れ負けです。</li></ol>
+<p>全画面にすると時計以外を隠します。Webページが本当の全画面にできないiPhoneでは、ブラウザのウィンドウいっぱいに表示します。「終了」をタップすると戻ります。</p>
+<h2>数値の意味</h2>
+<p><strong>15+10</strong>のような持ち時間は、1人15分に10秒の<strong>フィッシャー加算</strong>が付くという意味です。1手指すごとに10秒が自分の時計に加わります。加算があれば、毎手を加算時間より短く指す限り時間切れになりません。大きな数字は残り時間で、20秒未満では10分の1秒まで表示します。<strong>手数</strong>は各プレイヤーが指し終えた手の数です。開始時に10秒より多かったプレイヤーが10秒を切ると短いビープ音が、時間切れで長いビープ音が鳴ります。</p>
+<p>Clockfallアプリから2つの安全策を取り入れています。受け付けた押下から0.15秒以内の2回目のタップは無視するので、指が跳ねても自分の時計が再び動くことはありません。また、動いていない側のタップは何もしません。持ち時間の選び方は<a href="chess-time-controls.html">チェスの持ち時間の解説</a>を、マナーは<a href="../how-to-use-a-chess-clock.html">チェスクロックの使い方</a>（英語）をご覧ください。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>チェスクロックの3+2とはどういう意味ですか？</h3>
+<p>チェスクロックの3+2は、最初の持ち時間が1人3分で、1手指し終えるごとに2秒のフィッシャー加算が自分の時計に加わるという意味です。</p>
+<h3>最初に時計を押すのは誰ですか？</h3>
+<p>最初に時計を押すのは黒番のプレイヤーで、それによって白の時計が動き出します。このページでは、対局前にどちらかの半分をタップすると相手の時計が動き出します。</p>
+<h3>対局中にスマホの画面は消えませんか？</h3>
+<p>iPhoneの最新のSafariやChromeなど、Screen Wake Lock APIに対応したブラウザでは、時計が動いている間このページは画面を点灯したままにします。うまくいったかどうかは時計の下の注記に表示されます。</p>
+<h3>うっかり2回タップするとどうなりますか？</h3>
+<p>受け付けた押下から0.15秒以内の2回目のタップは無視されるので、指が跳ねても自分の時計が再び動くことはありません。動いていない側のタップも無視されます。</p>
+<h3>タブを切り替えても時計は正確ですか？</h3>
+<p>はい、タブを切り替えても時計は正確です。時間はティックを数えるのではなくシステム時計で計るので、戻ったときの表示は正しいままです。対局中はページを開いたままにしてください。</p>
+
+<div class="cta"><h2 style="margin-top:0">iPhoneでフル機能を</h2><p><strong>Clockfall</strong>はこの時計を無料のiPhoneアプリにしたもので、オフラインで動き、画面を点灯したままにします。1分から、40手目で30分追加されるFIDEの90 | 30まで15の持ち時間を内蔵し、押すたびに音と振動、残り10秒の警告、VoiceOver対応、広告なし。買い切りのClockfall Proでは、ブロンスタイン方式やシンプルディレイと2段目の持ち時間を使うカスタム持ち時間、3〜8人用のボードゲームタイマー、対局履歴が加わります。</p><p><a class="btn" href="https://apps.apple.com/app/id6848892904?ct=web-clockfall-ja">App Store で Clockfall を入手</a></p></div>
+<p><a href="./">← チェスクロックアプリ Clockfall</a> · <a href="chess-time-controls.html">チェスの持ち時間</a> · <a href="../how-to-use-a-chess-clock.html">チェスクロックの使い方（英語）</a></p>
+<footer>© 2026 Scott Zhu (App Store のデベロッパ名: 建慧 朱) · <a href="../privacy">プライバシー</a> · <a href="../support">サポート</a> · <a href="https://scottzhu.com/apps.html">その他のアプリ</a><!--langs--><br><span class="langs"><a href="../online-chess-clock.html" hreflang="en" lang="en">English</a> · <a href="../de/online-chess-clock.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/online-chess-clock.html" hreflang="es" lang="es">Español</a> · <a href="../fr/online-chess-clock.html" hreflang="fr" lang="fr">Français</a> · <span lang="ja" aria-current="page">日本語</span> · <a href="../ko/online-chess-clock.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/online-chess-clock.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/online-chess-clock.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../clock.js"></script>
+<script>
+(function () {
+  'use strict';
+  var C = window.ChessClockCore, $ = function (id) { return document.getElementById(id); };
+  var now = function () { return performance.now(); };
+  var base = 5, inc = 0, clock = new C.Clock(base * 60000, 0), raf = null, ctx = null, sound = true, lock = null, isFull = false, kbAt = -1e9;
+  var halves = [$('h0'), $('h1')], board = $('board');
+  function label(b, i) { return b + '+' + i; }
+  function tone(f, d, v) {
+    if (!sound) return;
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+      if (!ctx) ctx = new AC(); if (ctx.state === 'suspended') ctx.resume();
+      var o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime;
+      o.frequency.value = f; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v || 0.3, t + 0.005);
+      g.gain.setValueAtTime(v || 0.3, t + d - 0.01); g.gain.linearRampToValueAtTime(0, t + d);
+      o.connect(g); g.connect(ctx.destination); o.start(t); o.stop(t + d + 0.02);
+    } catch (e) {}
+  }
+  function wake(on) {
+    if (on) {
+      if (!('wakeLock' in navigator)) { $('wake').textContent = 'このブラウザは画面を点灯したままにできません。対局中は自動ロックを「なし」にしてください。'; return; }
+      if (lock) return;
+      navigator.wakeLock.request('screen').then(function (l) {
+        lock = l; $('wake').textContent = '時計が動いている間は画面が点灯したままになります。';
+        l.addEventListener('release', function () { lock = null; });
+      }, function () { $('wake').textContent = '画面が消える可能性があります：ブラウザが点灯の維持を拒否しました。対局中は自動ロックを「なし」にしてください。'; });
+    } else if (lock) { lock.release(); lock = null; }
+  }
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && clock.phase === 'running') wake(true); });
+  function render() {
+    var t = now();
+    if (clock.checkFlag(t)) { tone(440, 1.2, 0.4); wake(false); }
+    var low = clock.checkLowTime(t); if (low !== null) tone(880, 0.25);
+    for (var s = 0; s < 2; s++) {
+      var rem = clock.remaining(s, t), h = halves[s], run = clock.side === s && clock.phase === 'running';
+      $('t' + s).textContent = C.format(rem);
+      var flag = clock.phase === 'flagged' && clock.side === s;
+      $('m' + s).textContent = flag ? 'フラグ：時間切れ' : (clock.phase === 'paused' && clock.side === s ? '一時停止中 · ' : '') + '手数 ' + clock.moves[s];
+      h.classList.toggle('run', run || (clock.phase === 'paused' && clock.side === s));
+      h.classList.toggle('low', rem <= C.LOW_TIME);
+      h.classList.toggle('flag', flag);
+      h.setAttribute('aria-label', (s ? '下' : '上') + 'のプレイヤー、残り ' + C.format(rem) + '、' + clock.moves[s] + ' 手' + (run ? '、時計が動いています' : '') + (flag ? '、時間切れ' : ''));
+    }
+    $('pause').disabled = !(clock.phase === 'running' || clock.phase === 'paused');
+    $('pause').textContent = clock.phase === 'paused' ? '再開' : '一時停止';
+    if (clock.phase === 'running') raf = requestAnimationFrame(render); else raf = null;
+  }
+  function loop() { if (!raf) raf = requestAnimationFrame(render); }
+  function announce(m) { $('live').textContent = m; }
+  function press(s) {
+    var was = clock.phase;
+    if (!clock.press(s, now())) { render(); return; }
+    tone(1500, 0.03, 0.25); if (navigator.vibrate) navigator.vibrate(15);
+    if (was === 'ready') { wake(true); announce((clock.side ? '下' : '上') + 'のプレイヤーの時計が動き出しました。'); }
+    else announce((clock.side ? '下' : '上') + 'のプレイヤーの手番です。');
+    loop(); render();
+  }
+  halves.forEach(function (h, s) {
+    h.addEventListener('pointerdown', function (e) { if (e.button === 0) { e.preventDefault(); press(s); } });
+    h.addEventListener('click', function (e) { if (e.detail === 0 && now() - kbAt > 1000) press(s); }); // VoiceOver/switch activation
+  });
+  board.addEventListener('keydown', function (e) {
+    if ((e.key === ' ' || e.key === 'Enter') && e.target.classList.contains('half')) {
+      e.preventDefault(); kbAt = now();
+      press(clock.phase === 'running' ? clock.side : (e.target === halves[0] ? 0 : 1));
+    }
+  });
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'p' || e.key === 'P') && !/INPUT|TEXTAREA/.test(e.target.tagName)) togglePause();
+    if (e.key === 'Escape' && isFull) setFull(false);
+  });
+  function togglePause() {
+    if (clock.phase === 'running') { clock.pause(now()); wake(false); announce('一時停止しました。'); }
+    else if (clock.phase === 'paused') { clock.resume(now()); wake(true); announce('再開しました。'); loop(); }
+    render();
+  }
+  $('pause').addEventListener('click', togglePause);
+  function newGame(b, i) {
+    base = b; inc = i; clock = new C.Clock(Math.round(b * 60000), i * 1000); wake(false);
+    announce(label(b, i) + ' に設定しました。どちらかの半分をタップすると相手の時計が動き出します。'); render();
+  }
+  function inGame() { return clock.phase === 'running' || clock.phase === 'paused'; }
+  $('reset').addEventListener('click', function () { if (!inGame() || confirm('時計をリセットしますか？')) newGame(base, inc); });
+  $('snd').addEventListener('click', function () { sound = !sound; this.setAttribute('aria-pressed', sound); this.textContent = sound ? '音オン' : '音オフ'; });
+  var pbtns = Array.prototype.slice.call(document.querySelectorAll('#presets button'));
+  function select(btn) { pbtns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); }); }
+  pbtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.id === 'customBtn') { select(b); $('custom').hidden = false; $('cm').focus(); return; }
+      if (inGame() && !confirm(b.textContent + ' で新しい対局を始めますか？')) return;
+      $('custom').hidden = true; select(b); newGame(+b.dataset.b, +b.dataset.i);
+    });
+  });
+  $('setCustom').addEventListener('click', function () {
+    var m = parseFloat($('cm').value), i = parseInt($('ci').value, 10);
+    if (!(m >= 0.25 && m <= 300) || !(i >= 0 && i <= 120)) { announce('持ち時間は0.25〜300分、加算は0〜120秒で指定してください。'); return; }
+    if (inGame() && !confirm(label(m, i) + ' で新しい対局を始めますか？')) return;
+    newGame(m, i);
+  });
+  function setFull(on) {
+    isFull = on; $('full').textContent = on ? '終了' : '全画面';
+    if (on) {
+      var rf = board.requestFullscreen || board.webkitRequestFullscreen;
+      if (rf) { try { var p = rf.call(board); if (p && p.catch) p.catch(function () { board.classList.add('full'); }); } catch (e) { board.classList.add('full'); } }
+      else board.classList.add('full');
+    } else {
+      board.classList.remove('full');
+      var d = document; if (d.fullscreenElement || d.webkitFullscreenElement) (d.exitFullscreen || d.webkitExitFullscreen).call(d);
+    }
+  }
+  $('full').addEventListener('click', function () { setFull(!isFull); });
+  document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement && !board.classList.contains('full')) { isFull = false; $('full').textContent = '全画面'; } });
+  render();
+})();
+</script>
+</body></html>
