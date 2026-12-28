@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chess Time Controls Explained: Blitz, Rapid, Increment</title>
+<meta name="description" content="Bullet, blitz, rapid and classical, what 3+2 means, and how Fischer increment, Bronstein delay and simple delay differ, with FIDE&#x27;s definitions.">
+<link rel="canonical" href="https://scottzhu.com/clockfall-site/chess-time-controls.html">
+<meta name="apple-itunes-app" content="app-id=6848892904">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Chess Time Controls Explained: Blitz, Rapid, Increment">
+<meta property="og:description" content="Bullet, blitz, rapid and classical, what 3+2 means, and how Fischer increment, Bronstein delay and simple delay differ, with FIDE&#x27;s definitions.">
+<meta property="og:url" content="https://scottzhu.com/clockfall-site/chess-time-controls.html"><meta property="og:image" content="https://scottzhu.com/clockfall-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Chess Time Controls Explained: Blitz, Rapid, Increment">
+<meta name="twitter:description" content="Bullet, blitz, rapid and classical, what 3+2 means, and how Fischer increment, Bronstein delay and simple delay differ, with FIDE&#x27;s definitions."><meta name="twitter:image" content="https://scottzhu.com/clockfall-site/shot.jpg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Chess Time Controls Explained: Blitz, Rapid, Increment",
+ "description": "Bullet, blitz, rapid and classical, what 3+2 means, and how Fischer increment, Bronstein delay and simple delay differ, with FIDE's definitions.",
+ "image": "https://scottzhu.com/clockfall-site/shot.jpg",
+ "author": {
+  "@type": "Person",
+  "name": "Scott Zhu",
+  "url": "https://scottzhu.com/"
+ },
+ "datePublished": "2026-12-27",
+ "dateModified": "2026-12-27",
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://scottzhu.com/clockfall-site/chess-time-controls.html"
+ }
+}
+</script>
+</head><body><main>
+<nav><a href="./">Clockfall</a><a href="chess-time-controls.html">Time controls</a><a href="how-to-use-a-chess-clock.html">Chess clock rules</a><a href="support">Support</a><a href="privacy">Privacy</a></nav>
+<p class="k">Guide · Clockfall</p>
+<h1>Chess time controls explained</h1>
+<p>A time control says how much time each player gets for the game, and whether any time is added as it goes. It's written as base time and increment: <code>3+2</code> or <code>3 | 2</code> means 3 minutes each, plus 2 seconds after every move.</p>
+<h2>Bullet, blitz, rapid and classical</h2>
+<p>FIDE, the international chess federation, sorts games by the time each player has for the whole game, counting an increment as if the game lasted 60 moves: base time + 60 × increment.</p>
+<table><tr><th>Category</th><th>FIDE definition (per player)</th><th>Common controls</th></tr>
+<tr><td>Bullet</td><td>Not a separate FIDE category; usually under 3 minutes</td><td>1+0, 1+1, 2+1</td></tr>
+<tr><td>Blitz</td><td>10 minutes or less</td><td>3+0, 3+2, 5+0, 5+3</td></tr>
+<tr><td>Rapid</td><td>More than 10 and less than 60 minutes</td><td>10+0, 10+5, 15+10, 25+10, 30+0</td></tr>
+<tr><td>Classical (standard)</td><td>60 minutes or more</td><td>60+0, 90+30, 90+30 with +30 min at move 40</td></tr></table>
+<p>So 3+2 is blitz (3 + 60 × 2 s = 5 minutes), and 15+10 is rapid (15 + 10 = 25 minutes). Online sites use their own cut-offs, so the same control can land in different categories on different sites.</p>
+<h2>Sudden death</h2>
+<p>With no increment or delay, a player who runs out of time loses (with one exception, below). Sudden death is simple but leads to time scrambles, where a lost position can be won on the clock.</p>
+<h2>Fischer increment</h2>
+<p>Proposed by Bobby Fischer, the increment adds a fixed number of seconds after every move. Time can build up: if you move quickly, your clock can end higher than it started. Increment is now the most common way to play blitz, rapid and classical, because no one is left trying to make moves with a second on the clock.</p>
+<h2>Bronstein delay</h2>
+<p>Named after David Bronstein. After each move, the clock gives back the time you used on that move, up to the delay. With a 5-second Bronstein delay, a move that took 3 seconds costs nothing, and a move that took 20 seconds costs 15. Unlike Fischer, your time can never grow above where it started.</p>
+<h2>Simple delay (US delay)</h2>
+<p>Common in US Chess events. At the start of each turn, the clock waits for the delay before it starts counting down. Move within the delay and your time doesn't change. Simple delay and Bronstein delay give the same result on every move; they just show it differently. Simple delay counts down the delay first, while Bronstein counts down and adds back.</p>
+<h2>Multiple time controls</h2>
+<p>Classical games often have two stages. FIDE's standard control is 90 minutes for the first 40 moves, then 30 more minutes for the rest of the game, with a 30-second increment from move 1. When a player completes move 40, the extra time is added to their clock.</p>
+<h2>Running out of time</h2>
+<p>Under FIDE rules, a player whose time runs out loses, unless the opponent can't checkmate by any series of legal moves; then the game is drawn. A king alone, for example, can't win on time.</p>
+<h2>Which time control to choose</h2>
+<ul><li><strong>Learning or analysing:</strong> rapid, 15+10 or longer, gives time to think.</li>
+<li><strong>Club night:</strong> 5+3 or 10+5 is quick enough for several games.</li>
+<li><strong>Training for tournaments:</strong> play the control your event uses.</li>
+<li><strong>Uneven strength:</strong> give the stronger player less time.</li></ul>
+<div class="cta"><p><strong>Clockfall</strong> is a free chess clock for iPhone with 15 time controls from bullet to classical, Fischer increment, and a flag when time runs out. Bronstein, delay and a 3 to 8 player board game timer are in Pro.</p><p><a class="btn" href="https://apps.apple.com/app/id6848892904?ct=web-clockfall-timecontrols">Download on the App Store</a></p></div>
+<p><a href="./">← Clockfall chess clock</a> · <a href="how-to-use-a-chess-clock.html">How to use a chess clock</a></p>
+<footer>© 2026 Scott Zhu · <a href="privacy">Privacy</a> · <a href="support">Support</a> · <a href="https://scottzhu.com/apps.html">More apps</a></footer></main></body></html>
