@@ -1,0 +1,207 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Online Chess Clock: Free Timer with Increment</title>
+<meta name="description" content="A free online chess clock for your phone or laptop: two big tap halves, 1+0 to 15+10 presets or custom time, Fischer increment, pause, and a flag at zero.">
+<link rel="canonical" href="https://scottzhu.com/clockfall-site/online-chess-clock.html">
+<meta name="apple-itunes-app" content="app-id=6848892904">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Online Chess Clock: Free Timer with Increment">
+<meta property="og:description" content="A free online chess clock for your phone or laptop: two big tap halves, 1+0 to 15+10 presets or custom time, Fischer increment, pause, and a flag at zero.">
+<meta property="og:url" content="https://scottzhu.com/clockfall-site/online-chess-clock.html"><meta property="og:image" content="https://scottzhu.com/clockfall-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Online Chess Clock: Free Timer with Increment">
+<meta name="twitter:description" content="A free online chess clock for your phone or laptop: two big tap halves, 1+0 to 15+10 presets or custom time, Fischer increment, pause, and a flag at zero."><meta name="twitter:image" content="https://scottzhu.com/clockfall-site/shot.jpg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Online Chess Clock",
+ "url": "https://scottzhu.com/clockfall-site/online-chess-clock.html",
+ "description": "A free online chess clock for your phone or laptop: two big tap halves, 1+0 to 15+10 presets or custom time, Fischer increment, pause, and a flag at zero.",
+ "applicationCategory": "GameApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript.",
+ "isAccessibleForFree": true,
+ "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+ "author": {"@type": "Person", "name": "Scott Zhu", "url": "https://scottzhu.com/"}
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {"@type": "Question", "name": "What does 3+2 mean on a chess clock?", "acceptedAnswer": {"@type": "Answer", "text": "3 minutes per player to start, plus a 2-second Fischer increment added to your clock each time you finish a move."}},
+  {"@type": "Question", "name": "Who presses the clock first?", "acceptedAnswer": {"@type": "Answer", "text": "The player with Black presses to start White's clock. On this page, tapping either half before the game starts your opponent's clock."}},
+  {"@type": "Question", "name": "Will my phone's screen turn off during the game?", "acceptedAnswer": {"@type": "Answer", "text": "In browsers that support the Screen Wake Lock API, including current Safari on iPhone and Chrome, the page keeps the screen on while a clock runs. The note under the clock says whether it worked."}},
+  {"@type": "Question", "name": "What happens if I tap twice by accident?", "acceptedAnswer": {"@type": "Answer", "text": "A second tap within 0.15 seconds of an accepted press is ignored, so a bounce can't start your own clock again. Taps on the side that isn't running are ignored too."}},
+  {"@type": "Question", "name": "Does the clock keep time if I switch tabs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Time is measured from the system clock, not counted in ticks, so the display is right when you come back. Keep the page open during a game."}}
+ ]
+}
+</script>
+</head><body><main>
+<nav><a href="./">Clockfall</a><a href="online-chess-clock.html">Online clock</a><a href="chess-time-controls.html">Time controls</a><a href="how-to-use-a-chess-clock.html">Chess clock rules</a><a href="support">Support</a></nav>
+<p class="k">Free tool · works in your browser</p>
+<h1>Online chess clock</h1>
+<p>Pick a time control, lay your phone or laptop beside the board, and tap your half after each move.</p>
+
+<div class="presets" role="group" aria-label="Time control" id="presets">
+<button type="button" data-b="1" data-i="0">1+0</button><button type="button" data-b="3" data-i="2">3+2</button><button type="button" data-b="5" data-i="0" aria-pressed="true">5+0</button><button type="button" data-b="10" data-i="0">10+0</button><button type="button" data-b="15" data-i="10">15+10</button><button type="button" id="customBtn">Custom</button>
+</div>
+<div class="custom" id="custom" hidden>
+<label for="cm">Minutes each<input type="number" id="cm" min="0.25" max="300" step="0.25" value="25" inputmode="decimal"></label>
+<label for="ci">Increment (s)<input type="number" id="ci" min="0" max="120" step="1" value="5" inputmode="numeric"></label>
+<button type="button" id="setCustom">Set</button>
+</div>
+
+<div class="board" id="board" aria-label="Chess clock">
+<button type="button" class="half top" id="h0" aria-describedby="live"><span class="time" id="t0">5:00</span><span class="sub" id="m0">Moves 0</span></button>
+<div class="bar"><button type="button" id="pause" disabled>Pause</button><button type="button" id="reset">Reset</button><button type="button" id="snd" aria-pressed="true">Sound on</button><button type="button" id="full">Full screen</button></div>
+<button type="button" class="half bot" id="h1" aria-describedby="live"><span class="time" id="t1">5:00</span><span class="sub" id="m1">Moves 0</span></button>
+</div>
+<p class="status" id="live" aria-live="polite">Tap either half to start your opponent's clock.</p>
+<p class="status" id="wake">Keyboard: Space or Enter presses the clock that's running, P pauses.</p>
+
+<h2>How to use this chess clock</h2>
+<ol><li>Choose a time control. 1+0 is bullet, 3+2 and 5+0 are blitz, 10+0 and 15+10 are rapid. Custom sets any minutes per player and a Fischer increment from 0 to 120 seconds.</li>
+<li>Put the device flat between the players. The top half is upside down so the player across the board can read it.</li>
+<li>The player with Black taps their half to start White's clock. From then on, tap your own half when you finish a move; that stops your time and starts your opponent's.</li>
+<li>Pause stops both clocks, for an interruption or a dispute. Tap Resume to carry on with the same player to move.</li>
+<li>When a clock reaches zero its half turns red and shows the flag. That player has lost on time, unless the opponent can't checkmate.</li></ol>
+<p>Full screen hides everything but the clock. On iPhone, where web pages can't go truly full screen, it fills the browser window instead; tap Exit to leave.</p>
+<h2>What the numbers mean</h2>
+<p>A time control like <strong>15+10</strong> means 15 minutes per player plus a 10-second <strong>Fischer increment</strong>: after each move you finish, 10 seconds are added to your clock. Increment means you can't lose on time as long as each move takes less than the increment. The big number is the time you have left; under 20 seconds it shows tenths. <strong>Moves</strong> counts the moves each player has completed. A short beep sounds when a player drops under 10 seconds, if they started with more than that, and a longer one at the flag.</p>
+<p>Two safeguards come from the Clockfall app: a second tap within 0.15 s of an accepted press is ignored, so a bounce can't restart your clock, and taps on the half that isn't running do nothing. For more on choosing a control, see <a href="chess-time-controls.html">chess time controls explained</a>, and for etiquette, <a href="how-to-use-a-chess-clock.html">how to use a chess clock</a>.</p>
+
+<h2>FAQ</h2>
+<h3>What does 3+2 mean on a chess clock?</h3>
+<p>3 minutes per player to start, plus a 2-second Fischer increment added to your clock each time you finish a move.</p>
+<h3>Who presses the clock first?</h3>
+<p>The player with Black presses to start White's clock. On this page, tapping either half before the game starts your opponent's clock.</p>
+<h3>Will my phone's screen turn off during the game?</h3>
+<p>In browsers that support the Screen Wake Lock API, including current Safari on iPhone and Chrome, the page keeps the screen on while a clock runs. The note under the clock says whether it worked.</p>
+<h3>What happens if I tap twice by accident?</h3>
+<p>A second tap within 0.15 seconds of an accepted press is ignored, so a bounce can't start your own clock again. Taps on the side that isn't running are ignored too.</p>
+<h3>Does the clock keep time if I switch tabs?</h3>
+<p>Yes. Time is measured from the system clock, not counted in ticks, so the display is right when you come back. Keep the page open during a game.</p>
+
+<div class="cta"><h2 style="margin-top:0">Get the full version on iPhone</h2><p><strong>Clockfall</strong> is this clock as a free iPhone app that works offline and keeps the screen on: 15 built-in time controls from 1 minute to FIDE's 90 | 30 with 30 more minutes at move 40, a sound and a haptic tap on every press, a 10-second warning, VoiceOver support and no ads. Clockfall Pro, a one-time purchase, adds custom controls with Bronstein or simple delay and a second time control, a board game timer for 3 to 8 players, and game history.</p><p><a class="btn" href="https://apps.apple.com/app/id6848892904?ct=web-clockfall-tool">Get Clockfall on the App Store</a></p></div>
+<p><a href="./">← Clockfall chess clock app</a> · <a href="chess-time-controls.html">Chess time controls</a> · <a href="how-to-use-a-chess-clock.html">How to use a chess clock</a></p>
+<footer>© 2026 Scott Zhu · <a href="privacy">Privacy</a> · <a href="support">Support</a> · <a href="https://scottzhu.com/apps.html">More apps</a></footer></main>
+<script src="clock.js"></script>
+<script>
+(function () {
+  'use strict';
+  var C = window.ChessClockCore, $ = function (id) { return document.getElementById(id); };
+  var now = function () { return performance.now(); };
+  var base = 5, inc = 0, clock = new C.Clock(base * 60000, 0), raf = null, ctx = null, sound = true, lock = null, isFull = false, kbAt = -1e9;
+  var halves = [$('h0'), $('h1')], board = $('board');
+  function label(b, i) { return b + '+' + i; }
+  function tone(f, d, v) {
+    if (!sound) return;
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+      if (!ctx) ctx = new AC(); if (ctx.state === 'suspended') ctx.resume();
+      var o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime;
+      o.frequency.value = f; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v || 0.3, t + 0.005);
+      g.gain.setValueAtTime(v || 0.3, t + d - 0.01); g.gain.linearRampToValueAtTime(0, t + d);
+      o.connect(g); g.connect(ctx.destination); o.start(t); o.stop(t + d + 0.02);
+    } catch (e) {}
+  }
+  function wake(on) {
+    if (on) {
+      if (!('wakeLock' in navigator)) { $('wake').textContent = 'This browser can\'t keep the screen on. Set auto-lock to Never for the game.'; return; }
+      if (lock) return;
+      navigator.wakeLock.request('screen').then(function (l) {
+        lock = l; $('wake').textContent = 'The screen stays on while a clock runs.';
+        l.addEventListener('release', function () { lock = null; });
+      }, function () { $('wake').textContent = 'The screen may turn off: the browser refused to keep it on. Set auto-lock to Never for the game.'; });
+    } else if (lock) { lock.release(); lock = null; }
+  }
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && clock.phase === 'running') wake(true); });
+  function render() {
+    var t = now();
+    if (clock.checkFlag(t)) { tone(440, 1.2, 0.4); wake(false); }
+    var low = clock.checkLowTime(t); if (low !== null) tone(880, 0.25);
+    for (var s = 0; s < 2; s++) {
+      var rem = clock.remaining(s, t), h = halves[s], run = clock.side === s && clock.phase === 'running';
+      $('t' + s).textContent = C.format(rem);
+      var flag = clock.phase === 'flagged' && clock.side === s;
+      $('m' + s).textContent = flag ? 'Flag: out of time' : (clock.phase === 'paused' && clock.side === s ? 'Paused · ' : '') + 'Moves ' + clock.moves[s];
+      h.classList.toggle('run', run || (clock.phase === 'paused' && clock.side === s));
+      h.classList.toggle('low', rem <= C.LOW_TIME);
+      h.classList.toggle('flag', flag);
+      h.setAttribute('aria-label', (s ? 'Bottom' : 'Top') + ' player, ' + C.format(rem) + ' left, ' + clock.moves[s] + ' moves' + (run ? ', on the clock' : '') + (flag ? ', flagged' : ''));
+    }
+    $('pause').disabled = !(clock.phase === 'running' || clock.phase === 'paused');
+    $('pause').textContent = clock.phase === 'paused' ? 'Resume' : 'Pause';
+    if (clock.phase === 'running') raf = requestAnimationFrame(render); else raf = null;
+  }
+  function loop() { if (!raf) raf = requestAnimationFrame(render); }
+  function announce(m) { $('live').textContent = m; }
+  function press(s) {
+    var was = clock.phase;
+    if (!clock.press(s, now())) { render(); return; }
+    tone(1500, 0.03, 0.25); if (navigator.vibrate) navigator.vibrate(15);
+    if (was === 'ready') { wake(true); announce((clock.side ? 'Bottom' : 'Top') + ' player\'s clock started.'); }
+    else announce((clock.side ? 'Bottom' : 'Top') + ' player to move.');
+    loop(); render();
+  }
+  halves.forEach(function (h, s) {
+    h.addEventListener('pointerdown', function (e) { if (e.button === 0) { e.preventDefault(); press(s); } });
+    h.addEventListener('click', function (e) { if (e.detail === 0 && now() - kbAt > 1000) press(s); }); // VoiceOver/switch activation
+  });
+  board.addEventListener('keydown', function (e) {
+    if ((e.key === ' ' || e.key === 'Enter') && e.target.classList.contains('half')) {
+      e.preventDefault(); kbAt = now();
+      press(clock.phase === 'running' ? clock.side : (e.target === halves[0] ? 0 : 1));
+    }
+  });
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'p' || e.key === 'P') && !/INPUT|TEXTAREA/.test(e.target.tagName)) togglePause();
+    if (e.key === 'Escape' && isFull) setFull(false);
+  });
+  function togglePause() {
+    if (clock.phase === 'running') { clock.pause(now()); wake(false); announce('Paused.'); }
+    else if (clock.phase === 'paused') { clock.resume(now()); wake(true); announce('Resumed.'); loop(); }
+    render();
+  }
+  $('pause').addEventListener('click', togglePause);
+  function newGame(b, i) {
+    base = b; inc = i; clock = new C.Clock(Math.round(b * 60000), i * 1000); wake(false);
+    announce(label(b, i) + ' set. Tap either half to start your opponent\'s clock.'); render();
+  }
+  function inGame() { return clock.phase === 'running' || clock.phase === 'paused'; }
+  $('reset').addEventListener('click', function () { if (!inGame() || confirm('Reset the clocks?')) newGame(base, inc); });
+  $('snd').addEventListener('click', function () { sound = !sound; this.setAttribute('aria-pressed', sound); this.textContent = sound ? 'Sound on' : 'Sound off'; });
+  var pbtns = Array.prototype.slice.call(document.querySelectorAll('#presets button'));
+  function select(btn) { pbtns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); }); }
+  pbtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.id === 'customBtn') { select(b); $('custom').hidden = false; $('cm').focus(); return; }
+      if (inGame() && !confirm('Start a new game at ' + b.textContent + '?')) return;
+      $('custom').hidden = true; select(b); newGame(+b.dataset.b, +b.dataset.i);
+    });
+  });
+  $('setCustom').addEventListener('click', function () {
+    var m = parseFloat($('cm').value), i = parseInt($('ci').value, 10);
+    if (!(m >= 0.25 && m <= 300) || !(i >= 0 && i <= 120)) { announce('Use 0.25 to 300 minutes and 0 to 120 seconds of increment.'); return; }
+    if (inGame() && !confirm('Start a new game at ' + label(m, i) + '?')) return;
+    newGame(m, i);
+  });
+  function setFull(on) {
+    isFull = on; $('full').textContent = on ? 'Exit' : 'Full screen';
+    if (on) {
+      var rf = board.requestFullscreen || board.webkitRequestFullscreen;
+      if (rf) { try { var p = rf.call(board); if (p && p.catch) p.catch(function () { board.classList.add('full'); }); } catch (e) { board.classList.add('full'); } }
+      else board.classList.add('full');
+    } else {
+      board.classList.remove('full');
+      var d = document; if (d.fullscreenElement || d.webkitFullscreenElement) (d.exitFullscreen || d.webkitExitFullscreen).call(d);
+    }
+  }
+  $('full').addEventListener('click', function () { setFull(!isFull); });
+  document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement && !board.classList.contains('full')) { isFull = false; $('full').textContent = 'Full screen'; } });
+  render();
+})();
+</script>
+</body></html>
